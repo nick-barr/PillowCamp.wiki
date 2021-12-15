@@ -22,19 +22,3 @@
 7. Leave reviews for Spots
 - Signed in users will be able to leave reviews for Spots
 - Users must have also visited that spot to leave a review
-
-Bonus: Messaging
-Bonus: User/host profiles
-
-Logged in users can create chirps
-Users can view a list chirps
-Logged in users can edit existing chirps
-4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-
