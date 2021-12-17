@@ -7,8 +7,8 @@ PillowCamp, a Hipcamp clone, is a travel planning application for nature lovers 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (i.e. Bookings & Reviews)
-### 3. Users will be able to select and view Spots (01/04/2022, 2 days)
-- Spots will be displayed when a user searches for it.
+### 3. Users will be able to find Spots based on search input (01/04/2022, 2 days)
+- Spots will be displayed when a user searches for locations or select pre-defined filters (e.g. lake nearby, fires allowed, glamping).
 - Selecting a Spot will give added detail to the user.
 - Details will include information on the campsite area, high-quality site images, the essentials, and amenities.
 - There will also be a description, ability to book, and users should be able to choose a check-in and check-out dates.
