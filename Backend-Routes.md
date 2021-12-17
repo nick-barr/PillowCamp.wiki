@@ -16,7 +16,7 @@
 ### `reservations`
 - `GET /api/reservations`- if there is a reservation then I need to find out how to blank out the calendar dates
 - `GET /api/reservation/:id` - returns spot and all information associated with that spot
-- `POST /api/reservation - creates a reservation
+- `POST /api/reservation` - creates a reservation
 - `PATCH /api/reservation/:id` - edit a reservation
 - `DELETE /api/reservation/:id` - cancels a reservation
 
