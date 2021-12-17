@@ -22,4 +22,4 @@
 
 ### `reviews`
 - `GET /api/reviews`- get reviews and filter by associated spot
-- `POST /api/review- create a review
+- `POST /api/review`- create a review
