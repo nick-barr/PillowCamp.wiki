@@ -1,4 +1,19 @@
-## Organization for Frontend Components:
+## The following can be accessed whether logged in or logged out
+
+## Front end routes
+* `/`
+* `/search`
+    * Searches page outlined below
+* `/discover/lists/list-name`
+    * Similar to searches page with a few changes in components
+* `/state/area-name/`
+    * Similar to searches page with a few changes in components
+* `/state/area-name/spot-name`
+    * Details page
+
+***
+
+## Details for frontend routes & components
 * Root / Homepage
     * Header nav bar
         * nav links
