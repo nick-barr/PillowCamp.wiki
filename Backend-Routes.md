@@ -4,6 +4,7 @@
 ## API Endpoints
 ### `users`
 - `POST /api/users` - sign up
+- `PATCH /api/users/:id` - edit user information
 
 ### `session`
 - `POST /api/session` - log in
@@ -23,3 +24,5 @@
 ### `reviews`
 - `GET /api/reviews`- get reviews and filter by associated spot
 - `POST /api/review`- create a review
+- `PATCH /api/review/:id` - edits a review
+- `DELETE /api/review/:id` - deletes a review
