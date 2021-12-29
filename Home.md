@@ -7,4 +7,4 @@ Welcome to the PillowCamp wiki!
 + [Schema](https://github.com/nick-barr/PillowCamp/wiki/Schema)
 + [Backend routes](https://github.com/nick-barr/PillowCamp/wiki/Backend-Routes)
 + [Sample State](https://github.com/nick-barr/PillowCamp/wiki/Sample-State)
-+ [Frontend routes and components]
++ [Frontend routes and components](https://github.com/nick-barr/PillowCamp/wiki/Frontend-Routes)
